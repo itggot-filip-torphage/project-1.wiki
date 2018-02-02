@@ -2,6 +2,23 @@
 
 ## Vad har jag gjort idag?
 
+* Blivit klar med basen för förstasidan
+* Påbörjat med javascript till knappar
+
+## Vad har du lärt dig/vad var svårt?
+
+Jag har lärt mig hur man helt gör fields ha osynlig backgrund. Har också lärt mig hur man teoretisk kan implementera javascript i html/css kod. Det var svårt att få in JS kod i vissa situationer, tror jag kom på lösningen men hann inte fixa det. Jag har också lärt mig hur man får flera ibjekt att vara på samma rad inom en grid-ruta.
+
+## Vad ska jag göra nästa gång?
+
+Bli färdigt så att javascript fungerar. Ska också börja på någon annan sida utöver förstasidan.
+
+***
+
+# 2018-01-26
+
+## Vad har jag gjort idag?
+
 * Börjat med webbsidan
 * Skapat grid system 
 * Fixat support till material icons och de fonter jag kommer använda
