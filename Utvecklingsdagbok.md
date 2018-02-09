@@ -1,3 +1,20 @@
+# 2018-02-09
+
+## Vad har jag gjort idag?
+
+* Fixat så att input fälten är bra justerade
+* Fortsatt med javascript, fått en del att funka men inte riktigt som mina önskemål är
+
+## Vad har du lärt dig/vad var svårt?
+
+Jag har lärt mig mycket mer om javascript än förra gången och hur man kan använda det för att aktivera/avaktivera olika element på sidan. Det som var svårt var hitta något enkelt sätt att få sidan att ändra sig om man håller nere knappen (den blir till vanligt när den släpps)
+
+## Vad ska jag göra nästa gång?
+
+Ska försöka fortsätta lite med javascript och se om en bra lösning finns. Ska också fixa designen på sidan så att den inte ser så stel ut.
+
+***
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
