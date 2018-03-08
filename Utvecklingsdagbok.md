@@ -1,3 +1,37 @@
+# 2018-03-08
+
+## Vad har jag gjort idag?
+
+* Lagt till en till delsida
+* Fixat så man kan komma fram och tillbaka mellan delsidorna
+
+## Vad har du lärt dig/vad var svårt?
+
+Jag lärt mig hur man kan göra om en knapp så att den länkar till en annan delsida. Det som var svårt var att inte få det se ut som en länk, men fixade det men hjälp av en annan metod än "a".
+
+## Vad ska jag göra nästa gång?
+
+Om jag ska fortsätta med projektet ska jag designa om "main" sidan samt nog lägga till fler delsidor. Ska lämna in projektet nu så vet som sagt inte om jag kommer ändra/lägga till något.
+
+***
+
+# 2018-03-02
+
+## Vad har jag gjort idag?
+
+* Fixat kompatibilitet med desktop version
+* Fixat bakgrundsbild till både mobil och desktop version
+
+## Vad har du lärt dig/vad var svårt?
+
+Jag har förnyat minnet med hur man använder "media query", lärt mig att använda det i nya situationer. Det som var svårt var att få det se snyggt ut på desktop versionen. Hade även svårt att sätta "blur" på bakgrundsbilden ensam men löste det genom att sätta in den i en egen div klass.
+
+## Vad ska jag göra nästa gång?
+
+Nästa gång jag arbetar på detta ska jag lägga till en delsida för både mobil och desktop.
+
+***
+
 # 2018-02-09
 
 ## Vad har jag gjort idag?
